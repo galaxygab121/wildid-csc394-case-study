@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WildID • CSC 394 Project – Gabrielle Boyer-Baker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- =========================
+       NAVBAR & HERO SECTION
+       ========================= -->
+  <header class="hero">
+    <nav class="nav">
+      <!-- Simple text logo with your name/brand -->
+      <div class="logo">Gabrielle BB</div>
+
+      <!-- Top navigation links that jump to sections on the page -->
+      <ul class="nav-links">
+        <li><a href="#project">Project</a></li>
+        <li><a href="#demo">Live Demo</a></li>
+        <li><a href="#role">My Role</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#tech">Tech Stack</a></li>
+        <li><a href="#timesheet">Time & Effort</a></li>
+        <li><a href="#bestcase">Best Case</a></li>
+        <li><a href="#docs">Docs & Tutorial</a></li>
+        <li><a href="#outcomes">Outcomes</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-inner">
+      <!-- Left side: main intro text -->
+      <div class="hero-text">
+        <p class="eyebrow">CSC 394 • Software Projects</p>
+        <h1>WildID: AI-Powered Animal Species Identification</h1>
+        <p class="hero-subtitle">
+          I served as <strong>Project Manager</strong> and <strong>Tutorial Document Lead</strong> for
+          <em>WildID</em>, a full-stack web app that uses AI to identify animals from photos and
+          teaches users about conservation, habitat, and biodiversity.
+        </p>
+
+        <!-- Primary hero buttons -->
+        <div class="hero-buttons">
+          <a href="#project" class="btn primary">View Case Study</a>
+          <a href="#contact" class="btn ghost">Let’s Work Together</a>
+        </div>
+      </div>
+
+      <!-- Right side: project snapshot card -->
+      <div class="hero-card">
+        <p class="pill">Project Snapshot</p>
+        <ul>
+          <li><span>Class</span><span>CSC 394 – Software Projects</span></li>
+          <li><span>Team</span><span>“Red Turtles” (8 members)</span></li>
+          <li><span>Role</span><span>Project Manager & Docs</span></li>
+          <li><span>Tech</span><span>Flask, Python, AI Vision, Leaflet, SQLite</span></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================
+         PROJECT OVERVIEW
+         ========================= -->
+    <section id="project" class="section">
+      <h2>About the Project</h2>
+      <div class="grid two">
+        <!-- Project description -->
+        <div>
+          <h3>What is WildID?</h3>
+          <p>
+            WildID is a wildlife identification platform that lets users upload animal photos (PNG, JPG, JPEG,
+            GIF, BMP, WEBP) and receive AI-powered species recognition. The app then presents conservation
+            status, habitat information, and an interactive map so users can explore where the species lives.
+          </p>
+        </div>
+
+        <!-- Key features list -->
+        <div>
+          <h3>Key Features</h3>
+          <ul class="checklist">
+            <li>AI species identification with rich species facts</li>
+            <li>Conservation status, population trends, and threats</li>
+            <li>Interactive habitat map powered by Leaflet & OpenStreetMap</li>
+            <li>Community board for wildlife sightings and badge-based quests</li>
+            <li>Rate-limiting, CAPTCHA, browser fingerprinting & secure sessions</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         LIVE DEMO SECTION
+         (links to actual web app)
+         ========================= -->
+    <section id="demo" class="section section-alt">
+      <h2>Live WildID Web App</h2>
+      <p class="section-intro">
+        Explore the live WildID animal identification system my team and I built in CSC 394.
+        The app lets you upload an image, receive AI-powered species predictions, and view
+        maps and conservation information.
+      </p>
+
+      <div class="demo-box">
+        <p class="demo-description">
+          Click below to open the production version of the WildID web app:
+        </p>
+
+        <!-- Button that opens the real app in a new tab -->
+        <a href="https://wild-id.app/" class="btn primary" target="_blank">
+          Open WildID App
+        </a>
+
+        <p class="demo-note">
+          Note: WildID was built as a team capstone project with separate roles such as
+          backend implementation, security, UI, documentation, and video. This portfolio
+          page focuses specifically on my work as <strong>Project Manager</strong> and
+          <strong>Tutorial Document Lead</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================
+         MY ROLE SECTION
+         ========================= -->
+    <section id="role" class="section section-alt">
+      <h2>My Role: Project Manager & Documentation Lead</h2>
+      <p class="section-intro">
+        As Project Manager, I coordinated an 8-person team, aligned deadlines with course milestones,
+        led meetings, and authored the full tutorial document explaining how to use the WildID system
+        and its AI tools. I did not write the core backend code; this showcase focuses purely on my
+        project management and documentation work.
+      </p>
+
+      <div class="grid three">
+        <!-- Card: planning responsibilities -->
+        <article class="card">
+          <h3>Planning & Coordination</h3>
+          <ul>
+            <li>Led weekly meetings and status check-ins.</li>
+            <li>Maintained deadlines and translated class requirements into tasks.</li>
+            <li>Centralized team communication through Google Drive and Discord.</li>
+          </ul>
+        </article>
+
+        <!-- Card: scope & team management -->
+        <article class="card">
+          <h3>Team & Scope Management</h3>
+          <ul>
+            <li>Balanced scope across backend, security, UI, and demo video.</li>
+            <li>Tracked dependencies between design, implementation, docs, and video.</li>
+            <li>Unblocked teammates by clarifying requirements as scope shifted.</li>
+          </ul>
+        </article>
+
+        <!-- Card: documentation responsibilities -->
+        <article class="card">
+          <h3>Tutorial & Documentation</h3>
+          <ul>
+            <li>Wrote the full step-by-step WildID Tutorial section of the final document.</li>
+            <li>Documented how AI collaborators like Cursor.ai fit into our workflow.</li>
+            <li>Helped finalize the combined project manual + tutorial and time logs for submission.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================
+         PROCESS / TIMELINE
+         ========================= -->
+    <section id="process" class="section">
+      <h2>Process & Timeline</h2>
+      <div class="timeline">
+        <!-- Short summary of each phase -->
+        <div class="timeline-item">
+          <h3>1. Discovery & Vision</h3>
+          <p>We expanded a simple turtle ID tool into a full wildlife identification system.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2. Architecture & Security</h3>
+          <p>Defined layered architecture, Flask backend, AI integration, maps, and robust security controls.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>3. Implementation & Iteration</h3>
+          <p>Coordinated sprints, synced UI with backend, and kept documentation and tutorial in sync.</p>
+        </div>
+        <div class="timeline-item">
+          <h3>4. Demo, Feedback & Final Polish</h3>
+          <p>Organized demos, integrated feedback, and finalized the combined manual, tutorial, and time logs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         TECH STACK SECTION
+         ========================= -->
+    <section id="tech" class="section section-alt">
+      <h2>Technology Stack</h2>
+      <p class="section-intro">
+        I didn’t write all of this code myself, but as Project Manager and Documentation Lead,
+        I made sure our deliverables accurately reflected the full WildID tech stack.
+      </p>
+
+      <div class="grid three">
+        <!-- Frontend technologies -->
+        <article class="card soft">
+          <h3>Frontend</h3>
+          <ul class="tech-tags">
+            <li class="tech-tag">HTML5</li>
+            <li class="tech-tag">CSS3</li>
+            <li class="tech-tag">JavaScript</li>
+            <li class="tech-tag">Responsive Design</li>
+            <li class="tech-tag">Local Storage</li>
+            <li class="tech-tag">LeafletJS</li>
+            <li class="tech-tag">OpenStreetMap</li>
+          </ul>
+        </article>
+
+        <!-- Backend & security technologies -->
+        <article class="card soft">
+          <h3>Backend & Security</h3>
+          <ul class="tech-tags">
+            <li class="tech-tag">Python</li>
+            <li class="tech-tag">Flask</li>
+            <li class="tech-tag">Environment Variables</li>
+            <li class="tech-tag">Secure Cookies</li>
+            <li class="tech-tag">Server Sessions</li>
+            <li class="tech-tag">Rate Limiting</li>
+            <li class="tech-tag">CAPTCHA</li>
+            <li class="tech-tag">Browser Fingerprinting</li>
+          </ul>
+        </article>
+
+        <!-- AI tools and workflow tools you documented/used -->
+        <article class="card soft">
+          <h3>AI & Workflow Tools</h3>
+          <ul class="tech-tags">
+            <li class="tech-tag">Cursor.ai</li>
+            <li class="tech-tag">AI Refactoring</li>
+            <li class="tech-tag">AI Feature Generation</li>
+            <li class="tech-tag">AI Documentation Support</li>
+            <li class="tech-tag">Google Drive</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================
+         TIME & EFFORT SECTION
+         ========================= -->
+    <section id="timesheet" class="section">
+      <h2>Time & Effort as Project Manager</h2>
+      <p class="section-intro">
+        Based on the official CSC 394 time log, I spent <strong>32.5 hours</strong> on WildID
+        focused purely on project management, documentation, and tutorial work.
+      </p>
+
+      <div class="grid three stats-grid">
+        <!-- Total hours -->
+        <div class="stat-card">
+          <p class="stat-number">32.5</p>
+          <p class="stat-label">Total Logged Hours</p>
+          <p class="stat-caption">
+            Planning, meetings, tutorial writing, research, and coordination.
+          </p>
+        </div>
+
+        <!-- Meetings -->
+        <div class="stat-card">
+          <p class="stat-number">7</p>
+          <p class="stat-label">Group Meetings</p>
+          <p class="stat-caption">
+            Class-time and out-of-class sessions where I led updates and set goals.
+          </p>
+        </div>
+
+        <!-- Tutorial + AI tooling -->
+        <div class="stat-card">
+          <p class="stat-number">17</p>
+          <p class="stat-label">Tutorial & AI Tooling Hours</p>
+          <p class="stat-caption">
+            Writing and refining the WildID tutorial and experimenting with Cursor.ai.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         BEST CASE SECTION
+         (why you deserve a strong grade)
+         ========================= -->
+    <section id="bestcase" class="section section-alt">
+      <h2>Make Your Best Case</h2>
+      <p class="section-intro">
+        <em>Prompt: “MAKE YOUR BEST CASE why I should give you a good grade relative to your project
+        team peers in this class, based on specific things you did, with specific dates or date ranges
+        when possible.”</em>
+      </p>
+
+      <div class="card bestcase-card">
+        <p>
+          In CSC 394, my contributions as Project Manager and Tutorial Document Lead justify a strong grade
+          relative to my project team peers. From late September through November, I consistently took
+          responsibility for coordination, documentation, and delivery of key milestones. For example, at
+          the very beginning of the project around <strong>9/29</strong>, when a designer missed a deadline,
+          I stepped in and volunteered to create a rough draft so the team still had a direction to review
+          and iterate on rather than losing a week of progress.
+        </p>
+        <br />
+        <p>
+          Throughout the quarter, I attended and participated in every documented group meeting, including
+          early check-ins around <strong>9/29–9/30</strong> and subsequent weeks in October (such as
+          <strong>10/7</strong> and <strong>10/13</strong>), where I helped clarify roles, confirm each
+          person’s responsibilities, and keep our work aligned with the course schedule. While other team
+          members focused primarily on coding or design tasks, I was responsible for keeping everyone
+          synchronized and translating evolving requirements into concrete action items.
+        </p>
+        <br />
+        <p>
+          I also wrote the entire <strong>Tutorial</strong> section of our combined project manual +
+          tutorial document. I iterated on this deliverable across multiple due dates (around
+          <strong>10/10</strong>, <strong>10/20</strong>, and <strong>11/10</strong>), improving clarity,
+          adding screenshots, and making the instructions accessible for non-technical users. On top of
+          writing the tutorial itself, I <strong>oversaw changes to the rest of the manual</strong> by
+          reviewing edits from teammates, checking for consistency with the actual app, and ensuring that
+          our final submission told a coherent story about how WildID was planned, built, and used.
+        </p>
+        <br />
+        <p>
+          Beyond my official role, I also contributed extra value by documenting our use of AI tools such
+          as Cursor.ai, exploring how they could support refactoring, feature creation, and documentation.
+          This work helped the team use AI more intentionally and gave our final document a transparent and
+          honest account of how AI assisted the project. Overall, my impact spanned project management,
+          documentation, quality control, and team support—covering more areas and responsibilities than
+          many peers whose roles were narrower and more limited to a single part of the stack. Taken
+          together, the time I invested, the leadership I provided, and the deliverables I owned make a
+          strong case for a high grade relative to my project teammates.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================
+         DOCUMENTATION SECTION
+         ========================= -->
+    <section id="docs" class="section section-alt">
+      <h2>Documentation & Tutorial Work</h2>
+      <div class="grid two">
+        <!-- Combined manual + tutorial document -->
+        <div class="card soft">
+          <h3>Final Project Manual + Tutorial (Single Document)</h3>
+          <p>
+            Our team submitted one combined document that includes both the project manual
+            and the full user tutorial for WildID. Within that document, I was responsible for
+            writing the <strong>Tutorial</strong> portion, guiding users through how to upload
+            images, interpret AI results, explore maps, and understand our tooling.
+          </p>
+          <p>
+            I focused on making the tutorial approachable for non-technical readers while
+            still being accurate about the system’s features and limitations.
+          </p>
+          <div class="center">
+            <a
+              href="https://drive.google.com/file/d/1m3AX6N9jytaPewkwBqqUkhn9_cKp3025/view?usp=share_link"
+              class="btn primary"
+              target="_blank"
+            >
+              View Manual + Tutorial Document
+            </a>
+          </div>
+        </div>
+
+        <!-- Your role on the project manual side -->
+        <div class="card soft">
+          <h3>Oversight of Project Manual</h3>
+          <p>
+            While I did not write every section of the project manual myself, I
+            <strong>oversaw updates and changes</strong> to it so that it stayed consistent
+            with the evolving app and the tutorial I wrote.
+          </p>
+          <p>
+            This included reviewing edits from teammates, giving feedback on clarity and
+            structure, and making sure the manual, tutorial, and time sheets all told a
+            coherent story about how WildID was planned, built, and delivered.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         OUTCOMES & REFLECTION
+         ========================= -->
+    <section id="outcomes" class="section">
+      <h2>Outcomes & What I Learned</h2>
+      <div class="grid two">
+        <!-- Tangible results -->
+        <div>
+          <h3>Results</h3>
+          <ul class="checklist">
+            <li>Delivered a complete WildID documentation and tutorial package.</li>
+            <li>Successfully coordinated a multi-role team to a working AI-powered app.</li>
+            <li>Demonstrated project management, communication, and documentation skills.</li>
+          </ul>
+        </div>
+
+        <!-- Personal reflection -->
+        <div>
+          <h3>Reflection</h3>
+          <p>
+            This project strengthened my leadership and communication skills and showed me
+            how important clear documentation and planning are when multiple people are
+            working across different parts of the stack. It also confirmed how much I enjoy
+            guiding a technical project from idea to polished deliverable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACT SECTION
+         ========================= -->
+    <section id="contact" class="section section-alt">
+      <h2>Let’s Connect</h2>
+      <p class="section-intro">
+        I’m a Computer Science major and Project Manager on technical teams, interested in software
+        engineering, AI, and documentation that actually helps people use complex systems.
+      </p>
+
+      <!-- Contact methods (update LinkedIn/GitHub usernames) -->
+      <div class="contact-links">
+        <a href="mailto:gabrielleboyerbaker@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/gabrielle-boyer-baker-babb0b204/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/galaxygab121" target="_blank">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+       ========================= -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Gabrielle Boyer-Baker • WildID Project Case Study</p>
+  </footer>
+
+  <!-- Reveal-on-scroll + dynamic year -->
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Reveal-on-scroll animation using IntersectionObserver
+    const revealElements = document.querySelectorAll(
+      ".section, .hero-inner, .card, .stat-card, .demo-box"
+    );
+
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("reveal-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      {
+        threshold: 0.15,
+      }
+    );
+
+    revealElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
